@@ -19,10 +19,10 @@ const BankDialog = ({ open, onOpenChange }: BankDialogProps) => {
         <DialogHeader>
           <DialogTitle className="text-center">{t("bankInfor")}</DialogTitle>
         </DialogHeader>
-        <div>DE57100101232316418882</div>
-        <div translate="no">Econelo</div>
+        <div>DE64100101233819356350</div>
+        <div translate="no">MOC Promotion GmbH</div>
         <div>SWIFT/BIC QNTODEB2XXX</div>
-        <div>Bankname: QUOTO</div>
+        <div>Bankname: Qonto</div>
       </DialogContent>
     </Dialog>
   );

@@ -182,7 +182,7 @@ export const RouteInvoicePDF = ({ invoice }: RouteInvoicePDFProps) => {
         <View style={styles.header}>
           <View style={styles.flexColBlock}>
             <Text style={{ fontSize: 8 }}>
-              Prestige Home GmbH · Greifswalder Straße 226, 10405 Berlin
+              MOC Promotion GmbH · Gewerbestraße 4, 90579 Langenzenn
             </Text>
             <Text>
               {invoice.main_checkout.checkouts?.[0]?.user?.company_name ?? ""}

@@ -66,12 +66,12 @@ const TopFooter = () => {
           <h4 className="font-bold text-lg text-black">{t("ourLocation")}</h4>
 
           <a
-            href="https://www.google.com/maps/search/?api=1&query=Greifswalder%20Stra%C3%9Fe%20226"
+            href="https://www.google.com/maps/search/?api=1&query=Gewerbestra%C3%9Fe%204%2C%2090579%20Langenzenn"
             target="_blank"
             rel="noopener noreferrer"
             className="relative text-gray-700 text-base group inline-block cursor-pointer"
           >
-            <span className="inline-block">Greifswalder Straße 226</span>
+            <span className="inline-block">Gewerbestraße 4, 90579 Langenzenn</span>
 
             <span className="absolute left-0 -bottom-0.5 h-[2px] w-0 bg-primary transition-all duration-500 group-hover:w-full"></span>
           </a>

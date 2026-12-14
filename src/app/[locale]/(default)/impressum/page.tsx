@@ -6,13 +6,13 @@ import Script from "next/script";
 export const metadata: Metadata = {
   title: "Impressum | Econelo",
   description:
-    "Rechtliche Angaben und Kontaktdaten der Prestige Home GmbH gemäß § 5 TMG.",
+    "Rechtliche Angaben und Kontaktdaten der MOC Promotion GmbH gemäß § 5 TMG.",
   alternates: {
     canonical: "https://www.econelo.de/impressum",
   },
   openGraph: {
     title: "Impressum | Econelo",
-    description: "Rechtliche Angaben und Kontaktdaten der Prestige Home GmbH.",
+    description: "Rechtliche Angaben und Kontaktdaten der MOC Promotion GmbH.",
     url: "https://www.econelo.de/impressum",
     siteName: "Econelo",
     locale: "de_DE",
@@ -56,7 +56,7 @@ const staticPolicyResponse: PolicyResponse = {
           label: "Angaben gemäß § 5 TMG",
           tt: 1,
           content:
-            "<p>Prestige Home GmbH</p><p>Greifswalder Straße 226</p><p>10405 Berlin</p><p>Deutschland</p>",
+            "<p>MOC Promotion GmbH</p><p>Gewerbestraße 4</p><p>90579 Langenzenn</p><p>Deutschland</p>",
           created_at: "2026-04-16T00:00:00.000Z",
           updated_at: "2026-04-16T00:00:00.000Z",
         },
@@ -65,7 +65,7 @@ const staticPolicyResponse: PolicyResponse = {
           legal_policy_id: "impressum-static-tab",
           label: "Vertreten durch",
           tt: 2,
-          content: "<p>Herr Marco Oberste</p><p>Frau Duong Thuy Nguyen</p>",
+          content: "<p>Herr Marco Oberste</p>",
           created_at: "2026-04-16T00:00:00.000Z",
           updated_at: "2026-04-16T00:00:00.000Z",
         },
@@ -75,7 +75,7 @@ const staticPolicyResponse: PolicyResponse = {
           label: "Kontakt",
           tt: 3,
           content:
-            "<p>Telefonnummer: 02921 327 20 38</p><p>E-Mail: info@prestige-home.de</p>",
+            "<p>Telefonnummer: 030509313570</p><p>E-Mail: support@moc-promotion.de</p>",
           created_at: "2026-04-16T00:00:00.000Z",
           updated_at: "2026-04-16T00:00:00.000Z",
         },
@@ -161,8 +161,8 @@ export default function ImpressumPage() {
             about: { "@type": "Thing", name: "Legal Notice / Impressum" },
             publisher: {
               "@type": "Organization",
-              name: "Prestige Home GmbH",
-              legalName: "Prestige Home GmbH",
+              name: "MOC Promotion GmbH",
+              legalName: "MOC Promotion GmbH",
               url: "https://www.econelo.de",
               vatID: "DE454714336",
               logo: {
@@ -171,16 +171,16 @@ export default function ImpressumPage() {
               },
               contactPoint: {
                 "@type": "ContactPoint",
-                telephone: "+49 2921 3272038",
+                telephone: "+4930509313570",
                 contactType: "Customer Service",
                 areaServed: "DE",
                 availableLanguage: "German",
               },
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "Greifswalder Straße 226",
-                addressLocality: "Berlin",
-                postalCode: "10405",
+                streetAddress: "Gewerbestraße 4",
+                addressLocality: "Langenzenn",
+                postalCode: "90579",
                 addressCountry: "DE",
               },
             },

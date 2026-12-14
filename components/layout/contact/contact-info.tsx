@@ -46,7 +46,7 @@ const ContactInfo = () => {
               <h3 className="font-bold text-xl text-black group-hover:text-white">
                 {t("phone_number")}
               </h3>
-              <p className="text-gray-400 font-semibold">+49 30 814 537 080</p>
+              <p className="text-gray-400 font-semibold">030509313570</p>
             </div>
           </div>
 
