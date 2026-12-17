@@ -107,23 +107,6 @@ const MainFooter = () => {
           <div className="w-10 h-[2px] bg-primary mb-2" />
           <div className="space-y-2">
             <div className="text-primary font-bold text-lg">
-              Anfragen Händler und Medienagenturen
-            </div>
-            <>
-              <p className="text-gray-400 leading-relaxed max-w-xs">
-                Andreas Bachl
-              </p>
-              <p className="text-gray-400 leading-relaxed max-w-xs">
-                Key Account Manager DACH
-              </p>
-            </>
-            {/* <div className="text-gray-400">030509313570</div> */}
-            {/* <div className="text-gray-400">004368110327073</div> */}
-            <div className="text-gray-400">andreas.bachl@prestige-home.de</div>
-            {/* <p className="text-gray-400">{t("feelFree")}</p> */}
-          </div>
-          <div className="space-y-2">
-            <div className="text-primary font-bold text-lg">
               {t("repairService")}
             </div>
             {/* <p className="text-gray-400 leading-relaxed">service@econelo.de</p> */}
