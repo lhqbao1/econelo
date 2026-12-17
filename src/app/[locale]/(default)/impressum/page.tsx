@@ -85,7 +85,7 @@ const staticPolicyResponse: PolicyResponse = {
           label: "Umsatzsteuer-Identifikationsnummer",
           tt: 4,
           content:
-            "<p>gemäß § 27a Umsatzsteuergesetz: DE454714336</p>",
+            "<p>gemäß § 27a Umsatzsteuergesetz: DE464315105</p>",
           created_at: "2026-04-16T00:00:00.000Z",
           updated_at: "2026-04-16T00:00:00.000Z",
         },
@@ -95,7 +95,7 @@ const staticPolicyResponse: PolicyResponse = {
           label: "Eintragung im Handelsregister",
           tt: 5,
           content:
-            "<p>Registergericht: Amtsgericht Charlottenburg (Berlin).</p><p>Registernummer: HRB 274256 B</p>",
+            "<p>Registergericht: Amtsgericht München.</p><p>Registernummer: HRB 313275</p><p>Sitz der Gesellschaft: Unterschleißheim, Deutschland</p>",
           created_at: "2026-04-16T00:00:00.000Z",
           updated_at: "2026-04-16T00:00:00.000Z",
         },
@@ -164,7 +164,7 @@ export default function ImpressumPage() {
               name: "MOC Promotion GmbH",
               legalName: "MOC Promotion GmbH",
               url: "https://www.econelo.de",
-              vatID: "DE454714336",
+              vatID: "DE464315105",
               logo: {
                 "@type": "ImageObject",
                 url: "https://www.econelo.de/econelo-logo.png",
